@@ -1,0 +1,17 @@
+{
+  "student": "Чистякова Екатерина",
+  "age": 18,
+  "modules": [
+    "github",
+    "html",
+    "git bash",
+    "git",
+    "ssh"
+  ],
+  "deploy": {
+    "group": "ИР11-26-11",
+    "path": "ir11-26-11/resumechistyakova",
+    "host": "45.147.178.218"
+  },
+  "generatedAt": "2026-12-05T19:04:23.745Z"
+}
